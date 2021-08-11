@@ -173,8 +173,7 @@ function subscribeToCollections() {
 
     var key = parentName + ":" + parentId + ":" + collectionName;
 
-    console.log('subscribing to this:');
-    console.log(key);
+    console.log("🍩 Collections: Subscribing for updates from " + key);
 
     if (subscriptions[key]) {
       renewedSubscriptions[key] = subscriptions[key];
